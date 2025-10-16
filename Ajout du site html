@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique de Chemises</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff9e6;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #ffcc00;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      color: #333;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    .contenu {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .produits {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .produit {
+      background-color: #fff;
+      border: 2px solid #ffcc00;
+      border-radius: 10px;
+      padding: 15px;
+      width: 280px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .produit img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .prix {
+      font-size: 18px;
+      color: #ff8800;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    footer {
+      background-color: #ffcc00;
+      text-align: center;
+      padding: 10px;
+      font-weight: bold;
+      color: #333;
+      margin-top: 40px;
+    }
+
+    form {
+      background-color: #fff;
+      border: 2px solid #ffcc00;
+      border-radius: 10px;
+      padding: 20px;
+      width: 350px;
+      margin: 30px auto;
+      text-align: left;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      background-color: #ffcc00;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #ffaa00;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ma Boutique de Chemises</h1>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#produits">Nos Chemises</a>
+      <a href="#contact">Communication</a>
+    </nav>
+  </header>
+
+  <section id="accueil" class="contenu">
+    <h2>Bienvenue dans notre boutique 🌟</h2>
+    <p>Découvrez nos chemises élégantes à prix abordable.</p>
+  </section>
+
+  <section id="produits" class="contenu">
+    <h2>Nos Chemises</h2>
+    <div class="produits">
+      <div class="produit">
+        <img src="chemise1.jpg" alt="Chemise 1">
+        <h3>Chemise Classique</h3>
+        <p>Une chemise élégante parfaite pour le bureau.</p>
+        <p class="prix">Prix : 25 000 FBu</p>
+      </div>
+
+      <div class="produit">
+        <img src="chemise2.jpg" alt="Chemise 2">
+        <h3>Chemise Décontractée</h3>
+        <p>Style moderne et confortable pour tous les jours.</p>
+        <p class="prix">Prix : 22 000 FBu</p>
+      </div>
+
+      <div class="produit">
+        <img src="chemise3.jpg" alt="Chemise 3">
+        <h3>Chemise Premium</h3>
+        <p>Finition haut de gamme pour les grandes occasions.</p>
+        <p class="prix">Prix : 35 000 FBu</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contenu">
+    <h2>Communication Client - Commerçant 💬</h2>
+    <form>
+      <label>Nom :</label>
+      <input type="text" placeholder="Votre nom" required>
+      
+      <label>Email :</label>
+      <input type="email" placeholder="Votre adresse email" required>
+      
+      <label>Message :</label>
+      <textarea rows="5" placeholder="Votre message..." required></textarea>
+      
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Ma Boutique de Chemises - Tous droits réservés
+  </footer>
+
+</body>
+</html>
